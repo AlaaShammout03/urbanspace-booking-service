@@ -4,6 +4,7 @@ Spring Boot booking microservice for **UrbanSpace**, a cloud-native smart urban 
 
 This repository focuses on my main contribution to the project: the **booking service**.
 
+Live App: smarturbanresources.netlify.app
 ---
 
 ## Overview
