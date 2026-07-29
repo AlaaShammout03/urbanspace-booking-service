@@ -333,6 +333,7 @@ The service validates that booking times fall within the selected resource's ope
 ## Project Note
 
 This was a team-based cloud computing project. This repository focuses only on my booking-service contribution. Other services, such as authentication, resources, issues, profiles, and frontend, are not included here.
+Extracted from the team repository; full commit history lives there: "https://github.com/ahmedgheyas72/Smart-Urban-Resources-Platform/tree/main"
 
 ---
 
